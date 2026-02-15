@@ -1,0 +1,27 @@
+header{
+    background-color: #7981ef;
+    width:100%;
+    display: flex;
+    position: fixed;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 10px ;
+    z-index: 999;
+}
+logo{
+    text-decoration: none;
+    color: aqua;
+    text-transform: uppercase;
+    font-weight: 600;
+    font-size: 1;
+}
+navigtion a{
+text-decoration: none;
+color: aqua;
+font-weight: 600;
+font-size: large;
+padding-left: 20cm;
+}
+navigtion a:hover{
+    color: rgb(197, 151, 240);
+}
